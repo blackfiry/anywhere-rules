@@ -1,0 +1,62 @@
+# AppleFlow Siri AI (Beta) 繁体/英文 & 保留 CH/A 专项规则 for Clash / Mihomo
+# Source: https://raw.githubusercontent.com/Kianuni/AppleFlow/main/modules/AppleFlow-SiriAI-CHA.sgmodule
+# Version: 1.0.5, author: Kianuni. Converted: 2026-12-27
+# Usage: rule-providers behavior=classical, format=yaml; then RULE-SET,AppleFlow-SiriAI-CHA,PROXY
+# Note: use a low-latency US policy/node with UDP/QUIC support. Do not use if Siri is mainland Simplified Chinese.
+payload:
+  # 1. Siri AI (Beta) 繁体（台湾）/ 英文语音与种子接口（非大陆普通话 Siri 走代理）
+  - DOMAIN-SUFFIX,guzzoni.apple.com
+  - DOMAIN,seed.siri.apple.com
+  - DOMAIN,api-siri-prod.apple.com
+  - DOMAIN-SUFFIX,smoot.apple.com
+  # 2. 保留 CH/A 后缀时的区域校验与 ChatGPT 扩展地区解锁补充域
+  - DOMAIN,gspe1-ssl.ls.apple.com
+  - DOMAIN,gs-loc-cn.apple.com
+  - DOMAIN,bag.itunes.apple.com
+  - DOMAIN-SUFFIX,smp-device-content.apple.com
+  - DOMAIN,wps.apple.com
+  - DOMAIN,ls.apple.com
+  - DOMAIN,setup.icloud.com
+  # 3. Apple PCC 隐私云计算中继与外部 AI 扩展
+  - DOMAIN-SUFFIX,issuer.apple.com
+  - DOMAIN-SUFFIX,ropes.apple.com
+  - DOMAIN,mask-api.icloud.com
+  - DOMAIN,mask-api.fe2.apple-dns.net
+  - DOMAIN,mask.icloud.com
+  - DOMAIN,mask-h2.icloud.com
+  - DOMAIN,ss-cleanup-proxy-prod.us-east-1m.app.apple.com
+  - DOMAIN-SUFFIX,app.apple.com
+  - DOMAIN-SUFFIX,apple-relay.apple.com
+  - DOMAIN,apple-relay.mask.apple-dns.net
+  - DOMAIN-SUFFIX,apple-relay.cloudflare.com
+  - DOMAIN,apple-carry-relay.cloudflare.com
+  - DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+  - DOMAIN-SUFFIX,apple-relay.akamaized.net
+  - DOMAIN-SUFFIX,cp4.cloudflare.com
+  - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,chat.com
+  - DOMAIN-SUFFIX,sora.com
+  - DOMAIN-SUFFIX,oaistatic.com
+  - DOMAIN-SUFFIX,oaiusercontent.com
+  - DOMAIN-SUFFIX,oaistatsig.com
+  - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
+  - DOMAIN,openai-api.arkoselabs.com
+  - DOMAIN-SUFFIX,chatgpt.livekit.cloud
+  - DOMAIN-SUFFIX,host.livekit.cloud
+  - DOMAIN-SUFFIX,turn.livekit.cloud
+  - DOMAIN,lens.google.com
+  - DOMAIN-SUFFIX,gemini.google.com
+  - DOMAIN,gemini.gstatic.com
+  - DOMAIN,generativelanguage.googleapis.com
+  - DOMAIN,proactivebackend-pa.googleapis.com
+  - DOMAIN,robinfrontend-pa.googleapis.com
+  - DOMAIN,aistudio.google.com
+  - DOMAIN,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN-SUFFIX,deepmind.google
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,claude.com
+  - DOMAIN-SUFFIX,claudeusercontent.com
+  - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,grok.com

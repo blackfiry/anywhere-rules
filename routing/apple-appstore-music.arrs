@@ -1,0 +1,18 @@
+name = Apple 下载与音乐
+routing = 0
+# App Store 下载 / 资源
+2, iosapps.itunes.apple.com
+2, osxapps.itunes.apple.com
+2, iosapps.itunes.g.aaplimg.com
+2, osxapps.itunes.g.aaplimg.com
+2, mzstatic.com
+# Apple Music 音频流 / MV / 接口
+2, aod.itunes.apple.com
+2, aod-ssl.itunes.apple.com
+2, audio.itunes.apple.com
+2, audio-ssl.itunes.apple.com
+2, streamingaudio.itunes.apple.com
+2, mvod.itunes.apple.com
+2, amp-api-edge.media.apple.com
+2, blobstore.apple.com
+2, applemusic.com
